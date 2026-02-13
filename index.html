@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A heartfelt Valentine's Day app with vibrant colors, animations, and love emojis.">
+    <meta name="theme-color" content="#ff69b4">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+    <title>Happy Valentine's Day!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Music (Optional, with Mute) -->
+    <audio id="bgMusic" loop preload="none">
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Replace with a free romantic track, e.g., from freesound.org -->
+        Your browser does not support audio.
+    </audio>
+    <button id="musicToggle" class="music-btn">🔊 Play Music</button>
+
+    <!-- Section 1: Intro Description with Typewriter Effect -->
+    <section id="intro" class="section parallax">
+        <div class="card">
+            <h1 id="typewriter">The Ultimate Valentine’s Day App</h1>
+            <p>A heartfelt digital gift filled with vibrant colors, smooth animations, and playful emojis of roses and hearts. Each page is a love letter, wrapped in elegant white cards and surrounded by floating symbols of affection. With seamless navigation and enchanting visuals, this app is designed to make your Valentine smile brighter than ever.</p>
+            <button class="nav-btn" onclick="scrollToSection('message')" aria-label="Go to your message">Continue to Your Message ❤️</button>
+        </div>
+        <!-- Floating Emojis with Particles -->
+        <div class="floating-emojis">
+            🌹 💖 🌹 💖 🌹
+        </div>
+        <canvas id="particles"></canvas> <!-- For particle effects -->
+    </section>
+
+    <!-- Section 2: Personalized Message -->
+    <section id="message" class="section parallax">
+        <div class="card">
+            <h1>Happy Valentine's Day! ❤️</h1>
+            <p>To my amazing girlfriend, you're the best! 🌹💖</p>
+            <div class="emojis">
+                🌹 ❤️ 🌹 ❤️ 🌹
+            </div>
+            <button class="nav-btn" onclick="scrollToSection('gallery')" aria-label="Go to photo gallery">See Our Memories 📸</button>
+        </div>
+    </section>
+
+    <!-- Section 3: Photo Gallery (New Awesome Feature) -->
+    <section id="gallery" class="section parallax">
+        <div class="card">
+            <h2>Our Sweet Memories</h2>
+            <div class="photo-grid">
+                <img src="photos/photo1.jpg" alt="A romantic photo of us" loading="lazy">
+                <img src="photos/photo2.jpg" alt="Another special moment" loading="lazy">
+                <!-- Add more <img> tags as needed -->
+            </div>
+            <button class="nav-btn" onclick="scrollToSection('fun')" aria-label="Go to fun zone">Dive into the Fun! 🎉</button>
+        </div>
+    </section>
+
+    <!-- Section 4: Fun Zone with Taglines and Animations -->
+    <section id="fun" class="section parallax">
+        <div class="card">
+            <h2>Alternative Taglines</h2>
+            <ul class="taglines" id="taglineList">
+                <li>“A romantic web app that blooms with roses, beats with hearts, and celebrates love in every click.”</li>
+                <li>“Bright colors, sweet animations, and heartfelt messages — the perfect Valentine’s surprise.”</li>
+                <li>“Love, laughter, and roses in code form — the Valentine’s app she’ll never forget.”</li>
+            </ul>
+            <button id="animateBtn" aria-label="Trigger confetti and hearts animation">Click for Magic! ✨</button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
